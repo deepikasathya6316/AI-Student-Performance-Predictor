@@ -5,3 +5,4 @@ __pycache__/
 database/predictions.db
 .streamlit/secrets.toml
 .env
+model/student_model.pkl
