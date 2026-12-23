@@ -140,4 +140,4 @@ The integration of SQLite database storage, prediction history, and CSV export f
 
 Watch the project demonstration video:
 
-[Click here to watch the AI Student Performance Predictor demo](PASTE_YOUR_VIDEO_LINK_HERE)
+[Click here to watch the AI Student Performance Predictor demo](https://drive.google.com/file/d/125fw-sDKElUMCm8G0UESTZlgE19A9W3p/view?usp=sharing)
